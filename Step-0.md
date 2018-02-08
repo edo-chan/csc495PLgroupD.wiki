@@ -1,3 +1,5 @@
+Authors: Connor Crothers, Edward Chan, Ahmeid Husein
+
 # Bartok Rules
 
 *    Players: 4
